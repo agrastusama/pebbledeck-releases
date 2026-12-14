@@ -4,8 +4,8 @@
   <p><strong>Turn your phone or tablet into a control deck for your PC.</strong><br>
   Build the layout on Windows. Tap a key on Android to run it.</p>
   <p>
-    <a href="https://pebbledeck-beta.pages.dev/#download"><strong>Download the free beta</strong></a>
-    &nbsp; · &nbsp; <a href="https://pebbledeck-beta.pages.dev/setup">Setup guide</a>
+    <a href="https://usepebbledeck.com/#download"><strong>Download the free beta</strong></a>
+    &nbsp; · &nbsp; <a href="https://usepebbledeck.com/setup">Setup guide</a>
     &nbsp; · &nbsp; <a href="https://discord.gg/mx7xCnU3M3">Join Discord</a>
     &nbsp; · &nbsp; <a href="https://github.com/agrastusama/pebbledeck-releases/releases">Release notes</a>
   </p>
@@ -29,7 +29,7 @@ Add a clock or audio widget beside your keys. For soundboard clips, set the volu
 
 ## Get your first key working
 
-1. **Install both apps.** Get the Windows x64 installer and Android APK from the [download page](https://pebbledeck-beta.pages.dev/#download). Open Pebble Deck on both devices.
+1. **Install both apps.** Get the Windows x64 installer and Android APK from the [download page](https://usepebbledeck.com/#download). Open Pebble Deck on both devices.
 2. **Pair over Wi-Fi.** Connect both devices to the same trusted network. On Windows, choose **Pair device**. Scan the QR code inside Pebble Deck on Android. Approve on the PC only if both codes match.
 3. **Try Play / Pause.** Start music on the PC. Drag **Play / Pause** onto an empty key in the desktop editor, choose **Save & apply**, then tap the key on your phone.
 
@@ -52,7 +52,7 @@ OBS controls require OBS Studio with its WebSocket server enabled and configured
 <details>
 <summary><strong>Where does my data go?</strong></summary>
 
-Deck controls travel over an encrypted local connection. You can pair without an account. Optional usage statistics are off by default. See the [privacy policy](https://pebbledeck-beta.pages.dev/privacy) for details.
+Deck controls travel over an encrypted local connection. You can pair without an account. Optional usage statistics are off by default. See the [privacy policy](https://usepebbledeck.com/privacy) for details.
 
 </details>
 
